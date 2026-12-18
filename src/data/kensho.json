@@ -1792,5 +1792,70 @@
     "prize": "詳細はリンク先を確認",
     "entryMethod": "Web",
     "createdAt": "2026-12-07"
+  },
+  {
+    "id": "Yml5b3JpLTE3OTc2",
+    "title": "Bou Jeloud（ブージュ）のアウター 総額20万円分",
+    "description": "Bou Jeloud（ブージュ）のアウター 総額20万円分",
+    "category": "その他",
+    "deadline": "2027-01-18",
+    "imageUrl": "http://www.boujeloud.com/cdn/shop/files/new-black-2023.png?v=1693568446&width=2048",
+    "url": "https://kensho-biyori.com/c/3039/",
+    "sponsor": "各スポンサー",
+    "prize": "詳細はリンク先を確認",
+    "entryMethod": "Web",
+    "createdAt": "2026-12-18"
+  },
+  {
+    "id": "Yml5b3JpLTE3OTc2",
+    "title": "プレミアムプラン 3か月 月額99円 +500円分のAmazonギフトカードプレゼント",
+    "description": "プレミアムプラン 3か月 月額99円 +500円分のAmazonギフトカードプレゼント",
+    "category": "ギフト券",
+    "deadline": "2027-01-18",
+    "imageUrl": "/offers/audible.jpg",
+    "url": "https://kensho-biyori.com/pr/audible/?from=hero",
+    "sponsor": "各スポンサー",
+    "prize": "詳細はリンク先を確認",
+    "entryMethod": "Web",
+    "createdAt": "2026-12-18"
+  },
+  {
+    "id": "Yml5b3JpLTE3OTc2",
+    "title": "現金100万円（抽選で1名）、DMMポイント最大1万ポイントなど",
+    "description": "現金100万円（抽選で1名）、DMMポイント最大1万ポイントなど",
+    "category": "ギフト券",
+    "deadline": "2027-01-18",
+    "imageUrl": "https://ke-ma.net/wp-content/uploads/2026/12/ogp-bnr-general_A-9-01.png",
+    "url": "https://kensho-biyori.com/c/2972/",
+    "sponsor": "各スポンサー",
+    "prize": "詳細はリンク先を確認",
+    "entryMethod": "Web",
+    "createdAt": "2026-12-18"
+  },
+  {
+    "id": "Yml5b3JpLTE3OTc2",
+    "title": "対象店舗で使える商品券 総額10万円分（5,000円分・2,000円分・1,000円分を抽選で計64名に進呈）",
+    "description": "対象店舗で使える商品券 総額10万円分（5,000円分・2,000円分・1,000円分を抽選で計64名に進呈）",
+    "category": "ギフト券",
+    "deadline": "2027-01-18",
+    "imageUrl": "",
+    "url": "https://kensho-biyori.com/c/2951/",
+    "sponsor": "各スポンサー",
+    "prize": "詳細はリンク先を確認",
+    "entryMethod": "Web",
+    "createdAt": "2026-12-18"
+  },
+  {
+    "id": "Yml5b3JpLTE3OTc2",
+    "title": "商品券（総額10万円分・対象4店舗で利用可能、各店舗16名に抽選）",
+    "description": "商品券（総額10万円分・対象4店舗で利用可能、各店舗16名に抽選）",
+    "category": "ギフト券",
+    "deadline": "2027-01-18",
+    "imageUrl": "https://prcdn.freetls.fastly.net/release_image/32099/537/32099-537-af4b55524ff68ed6df14a8b3568b3213-1920x1080.jpg",
+    "url": "https://kensho-biyori.com/c/2842/",
+    "sponsor": "各スポンサー",
+    "prize": "詳細はリンク先を確認",
+    "entryMethod": "Web",
+    "createdAt": "2026-12-18"
   }
 ]
