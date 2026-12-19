@@ -1857,5 +1857,44 @@
     "prize": "詳細はリンク先を確認",
     "entryMethod": "Web",
     "createdAt": "2026-12-18"
+  },
+  {
+    "id": "Yml5b3JpLTE3OTc3",
+    "title": "最大9,999円分相当の選べるギフトポイント（抽選で100名）",
+    "description": "最大9,999円分相当の選べるギフトポイント（抽選で100名）",
+    "category": "ギフト券",
+    "deadline": "2027-01-19",
+    "imageUrl": "https://www.appbank.net/wp-content/uploads/2026/12/press-1a2837327446-img001-screenshot-910efb195f96c009_01_ogp-44e7982112.webp",
+    "url": "https://kensho-biyori.com/c/3067/",
+    "sponsor": "各スポンサー",
+    "prize": "詳細はリンク先を確認",
+    "entryMethod": "Web",
+    "createdAt": "2026-12-19"
+  },
+  {
+    "id": "Yml5b3JpLTE3OTc3",
+    "title": "最大9,999円分の選べるギフトポイント（抽選で100名）",
+    "description": "最大9,999円分の選べるギフトポイント（抽選で100名）",
+    "category": "ギフト券",
+    "deadline": "2027-01-19",
+    "imageUrl": "https://news.dellows.jp/wp-content/uploads/2026/12/1734119_1.jpg",
+    "url": "https://kensho-biyori.com/c/3036/",
+    "sponsor": "各スポンサー",
+    "prize": "詳細はリンク先を確認",
+    "entryMethod": "Web",
+    "createdAt": "2026-12-19"
+  },
+  {
+    "id": "Yml5b3JpLTE3OTc3",
+    "title": "選べるギフトポイント（最大9,999円分相当）",
+    "description": "選べるギフトポイント（最大9,999円分相当）",
+    "category": "ギフト券",
+    "deadline": "2027-01-19",
+    "imageUrl": "https://img.topics.smt.news.goo.ne.jp/picture/insidegames/m_insidegames-192881.jpg",
+    "url": "https://kensho-biyori.com/c/3026/",
+    "sponsor": "各スポンサー",
+    "prize": "詳細はリンク先を確認",
+    "entryMethod": "Web",
+    "createdAt": "2026-12-19"
   }
 ]
