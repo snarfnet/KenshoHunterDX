@@ -1948,5 +1948,31 @@
     "prize": "詳細はリンク先を確認",
     "entryMethod": "Web",
     "createdAt": "2026-12-24"
+  },
+  {
+    "id": "Yml5b3JpLTE3OTgy",
+    "title": "星野リゾート宿泊ギフト券（15万円分）、オリジナルカタログギフト（3万円分）、選べるデジタル金券（1万円相当）のいずれか",
+    "description": "星野リゾート宿泊ギフト券（15万円分）、オリジナルカタログギフト（3万円分）、選べるデジタル金券（1万円相当）のいずれか",
+    "category": "旅行",
+    "deadline": "2027-01-25",
+    "imageUrl": "https://www.kyushu-card.co.jp/brand_campaign/resources/images/cp-ogp.jpg",
+    "url": "https://kensho-biyori.com/c/3294/",
+    "sponsor": "各スポンサー",
+    "prize": "詳細はリンク先を確認",
+    "entryMethod": "Web",
+    "createdAt": "2026-12-25"
+  },
+  {
+    "id": "Yml5b3JpLTE3OTgy",
+    "title": "Amazonデジタルギフト10,000円分（50名）、Amazonデジタルギフト500円分（引用リポスト賞品・20名）",
+    "description": "Amazonデジタルギフト10,000円分（50名）、Amazonデジタルギフト500円分（引用リポスト賞品・20名）",
+    "category": "ギフト券",
+    "deadline": "2027-01-25",
+    "imageUrl": "",
+    "url": "https://kensho-biyori.com/c/3048/",
+    "sponsor": "各スポンサー",
+    "prize": "詳細はリンク先を確認",
+    "entryMethod": "Web",
+    "createdAt": "2026-12-25"
   }
 ]
