@@ -1974,5 +1974,44 @@
     "prize": "詳細はリンク先を確認",
     "entryMethod": "Web",
     "createdAt": "2026-12-25"
+  },
+  {
+    "id": "Yml5b3JpLTE3OTgz",
+    "title": "Travelpayoutsアカウントの残高に93.09米ドル（約15,000円相当）",
+    "description": "Travelpayoutsアカウントの残高に93.09米ドル（約15,000円相当）",
+    "category": "食品",
+    "deadline": "2027-01-27",
+    "imageUrl": "https://prcdn.freetls.fastly.net/release_image/193708/10/193708-10-149e46885abc8fd328ca7814ead4caf0-1920x1005.png?format=jpeg&auto=webp&fit=bounds&width=1440&height=756",
+    "url": "https://kensho-biyori.com/c/3333/",
+    "sponsor": "各スポンサー",
+    "prize": "詳細はリンク先を確認",
+    "entryMethod": "Web",
+    "createdAt": "2026-12-27"
+  },
+  {
+    "id": "Yml5b3JpLTE3OTgz",
+    "title": "えらべるPay 最大10,000円分",
+    "description": "えらべるPay 最大10,000円分",
+    "category": "その他",
+    "deadline": "2027-01-27",
+    "imageUrl": "https://appmedia.jp/wp-content/uploads/2026/12/101929_sm9u2.webp",
+    "url": "https://kensho-biyori.com/c/3291/",
+    "sponsor": "各スポンサー",
+    "prize": "詳細はリンク先を確認",
+    "entryMethod": "Web",
+    "createdAt": "2026-12-27"
+  },
+  {
+    "id": "Yml5b3JpLTE3OTgz",
+    "title": "Amazonデジタルギフト10,000円分（50名）、Amazonデジタルギフト500円分（20名）",
+    "description": "Amazonデジタルギフト10,000円分（50名）、Amazonデジタルギフト500円分（20名）",
+    "category": "ギフト券",
+    "deadline": "2027-01-27",
+    "imageUrl": "https://news.dellows.jp/wp-content/uploads/2026/12/1745467_1.jpg",
+    "url": "https://kensho-biyori.com/c/3050/",
+    "sponsor": "各スポンサー",
+    "prize": "詳細はリンク先を確認",
+    "entryMethod": "Web",
+    "createdAt": "2026-12-27"
   }
 ]
