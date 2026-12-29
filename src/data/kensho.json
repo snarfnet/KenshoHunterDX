@@ -2026,5 +2026,31 @@
     "prize": "詳細はリンク先を確認",
     "entryMethod": "Web",
     "createdAt": "2026-12-28"
+  },
+  {
+    "id": "Yml5b3JpLTE3OTg1",
+    "title": "えらべるPay 1万円分（毎日抽選で1名）、えらべるPay 1,000円分（毎日抽選で50名）、虹の宝石50個（毎日抽選で50名）",
+    "description": "えらべるPay 1万円分（毎日抽選で1名）、えらべるPay 1,000円分（毎日抽選で50名）、虹の宝石50個（毎日抽選で50名）",
+    "category": "その他",
+    "deadline": "2027-01-29",
+    "imageUrl": "https://image.gamer.ne.jp/news/2026/20261227/00033471198d7ef3e47cd7f5f8c624bcb94a/o/1.jpg",
+    "url": "https://kensho-biyori.com/c/3354/",
+    "sponsor": "各スポンサー",
+    "prize": "詳細はリンク先を確認",
+    "entryMethod": "Web",
+    "createdAt": "2026-12-29"
+  },
+  {
+    "id": "Yml5b3JpLTE3OTg1",
+    "title": "SUBARU新車購入資金50万円分のクーポン",
+    "description": "SUBARU新車購入資金50万円分のクーポン",
+    "category": "ギフト券",
+    "deadline": "2027-01-29",
+    "imageUrl": "",
+    "url": "https://kensho-biyori.com/c/3326/",
+    "sponsor": "各スポンサー",
+    "prize": "詳細はリンク先を確認",
+    "entryMethod": "Web",
+    "createdAt": "2026-12-29"
   }
 ]
