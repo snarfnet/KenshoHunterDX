@@ -2065,5 +2065,31 @@
     "prize": "詳細はリンク先を確認",
     "entryMethod": "Web",
     "createdAt": "2026-12-30"
+  },
+  {
+    "id": "Yml5b3JpLTE3OTg3",
+    "title": "Amazonギフト券1万円分",
+    "description": "Amazonギフト券1万円分",
+    "category": "ギフト券",
+    "deadline": "2027-01-31",
+    "imageUrl": "https://1-point.net/wp-content/uploads/2026/12/iizukaautorace20261231.webp",
+    "url": "https://kensho-biyori.com/c/3366/",
+    "sponsor": "各スポンサー",
+    "prize": "詳細はリンク先を確認",
+    "entryMethod": "Web",
+    "createdAt": "2026-12-31"
+  },
+  {
+    "id": "Yml5b3JpLTE3OTg3",
+    "title": "ゲーミングPC「G TUNE FG-A7G7T」（Ryzen 7 9800X3D・GeForce RTX 5070 Ti搭載、約60万円相当）",
+    "description": "ゲーミングPC「G TUNE FG-A7G7T」（Ryzen 7 9800X3D・GeForce RTX 5070 Ti搭載、約60万円相当）",
+    "category": "家電",
+    "deadline": "2027-01-31",
+    "imageUrl": "https://cimg.kgl-systems.io/camion/files/96489/thumbnail_nxMR.jpg?x=1280",
+    "url": "https://kensho-biyori.com/c/3414/",
+    "sponsor": "各スポンサー",
+    "prize": "詳細はリンク先を確認",
+    "entryMethod": "Web",
+    "createdAt": "2026-12-31"
   }
 ]
