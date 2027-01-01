@@ -2091,5 +2091,18 @@
     "prize": "詳細はリンク先を確認",
     "entryMethod": "Web",
     "createdAt": "2026-12-31"
+  },
+  {
+    "id": "Yml5b3JpLTE3OTg4",
+    "title": "旅行券100万円分",
+    "description": "旅行券100万円分",
+    "category": "旅行",
+    "deadline": "2027-02-01",
+    "imageUrl": "https://japan.cnet.com/media/c/2012/images/logo/logo_ogp_1200.png",
+    "url": "https://kensho-biyori.com/c/3528/",
+    "sponsor": "各スポンサー",
+    "prize": "詳細はリンク先を確認",
+    "entryMethod": "Web",
+    "createdAt": "2027-01-01"
   }
 ]
